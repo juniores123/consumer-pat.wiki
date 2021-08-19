@@ -1,0 +1,1 @@
+Segue o link para o download do postman collection para os testes https://drive.google.com/file/d/1acVcFHJ7N5_uZxtu4qVFe-MHz9UWDGgM/view?usp=sharing
